@@ -7,20 +7,20 @@ title: Research
 
 ## Open-source projects
 
-- [a2c_ase](https://github.com/abhijeetgangan/a2c_ase) — ASE-friendly implementation of the amorphous-to-crystalline (a2c) workflow.
-- [lammps-jax](https://github.com/abhijeetgangan/lammps-jax) — LAMMPS plugin for running JAX force fields with `jax.export` and a PJRT runtime.
-- [aoti_mlip](https://github.com/abhijeetgangan/aoti_mlip) — PyTorch AOTInductor for universal machine-learned interatomic potentials.
-- [mace-eqx](https://github.com/abhijeetgangan/mace-eqx) — Standalone Equinox implementation of MACE using cuequivariance_jax.
-- [torch_matfunc](https://github.com/abhijeetgangan/torch_matfunc) — PyTorch matrix functions: matrix exponential with its Fréchet derivative and an analytical 3×3 matrix logarithm.
-- [ase-jax](https://github.com/abhijeetgangan/ase-jax) — Minimal ASE calculators backed by JAX and JAX-MD energy functions.
+- [a2c_ase](https://github.com/abhijeetgangan/a2c_ase) - ASE-friendly implementation of the amorphous-to-crystalline (a2c) workflow.
+- [lammps-jax](https://github.com/abhijeetgangan/lammps-jax) - LAMMPS plugin for running JAX force fields with `jax.export` and a PJRT runtime.
+- [aoti_mlip](https://github.com/abhijeetgangan/aoti_mlip) - PyTorch AOTInductor for universal machine-learned interatomic potentials.
+- [mace-eqx](https://github.com/abhijeetgangan/mace-eqx) - Standalone Equinox implementation of MACE using cuequivariance_jax.
+- [torch_matfunc](https://github.com/abhijeetgangan/torch_matfunc) - PyTorch matrix functions: matrix exponential with its Fréchet derivative and an analytical 3×3 matrix logarithm.
+- [ase-jax](https://github.com/abhijeetgangan/ase-jax) - Minimal ASE calculators backed by JAX and JAX-MD energy functions.
 
 </div>
 <div markdown="1">
 
 ## Maintainer
 
-- [jax-md](https://github.com/jax-md/jax-md) — Differentiable, hardware-accelerated molecular dynamics in JAX.
-- [torch-sim](https://github.com/TorchSim/torch-sim) — Torch-native, batchable atomistic simulation.
+- [jax-md](https://github.com/jax-md/jax-md) - Differentiable, hardware-accelerated molecular dynamics in JAX.
+- [torch-sim](https://github.com/TorchSim/torch-sim) - Torch-native, batchable atomistic simulation.
 
 </div>
 </div>
