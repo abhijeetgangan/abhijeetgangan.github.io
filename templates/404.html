@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Page not found · {{ site.title }}{% endblock %}
+{% block main %}
+<section class="not-found">
+  <header class="article-header">
+    <h1 class="article-title">{{ page.title or 'Page not found' }}</h1>
+  </header>
+  <div class="prose">
+    {% if page.html %}{{ page.html | safe }}{% else %}
+    <p>There is nothing at this address. It may have moved, or the link may be wrong.</p>
+    {% endif %}
+    <p>Try the <a href="{{ site.base_url }}/">home page</a> or the <a href="{{ site.base_url }}/research/">research page</a>.</p>
+  </div>
+</section>
+{% endblock %}

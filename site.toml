@@ -1,0 +1,16 @@
+title = "Abhijeet Gangan"
+author = "Abhijeet S. Gangan"
+description = "Personal site"
+base_url = ""
+language = "en"
+
+[[nav]]
+title = "Research"
+url = "/research/"
+
+[links]
+github = "https://github.com/abhijeetgangan"
+twitter = "https://x.com/ganganabhijeet"
+linkedin = "https://www.linkedin.com/in/abhijeet-gangan/"
+scholar = ""
+email = ""

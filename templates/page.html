@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block main %}
+<article class="page">
+  <header class="article-header">
+    <h1 class="article-title">{{ page.title }}</h1>
+    {% if page.summary %}<p class="article-summary">{{ page.summary }}</p>{% endif %}
+  </header>
+  <div class="prose">
+{{ page.html | safe }}
+  </div>
+</article>
+{% endblock %}
