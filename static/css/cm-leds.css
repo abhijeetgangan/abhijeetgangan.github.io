@@ -1,0 +1,23 @@
+/* cm-lights page */
+.prose h2 { margin: 2.4rem 0 0.6rem; font-size: 1.2rem; text-align: left; text-transform: none; }
+.prose h2::before { content: none; }
+.prose .refs li { margin: 0.3rem 0; font-size: 0.9rem; }
+.cm-widget { margin: 1.8rem 0; text-align: left; container-type: inline-size; }
+.cm-leds { display: flex; align-items: center; justify-content: center; }
+.cm-ctl { display: grid; gap: 0.5rem; padding-top: 0.8rem; font-size: 0.9rem; }
+.cm-ctl > div { display: grid; grid-template-columns: 4.2em minmax(0, 1fr); align-items: center; gap: 0.5rem 0.6rem; }
+.cm-ctl [role="group"] { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem; }
+.cm-ctl .seg { gap: 0; }
+.cm-ctl button { font: inherit; color: var(--fg); background: none; border: 1px solid var(--rule); padding: 0 0.55rem; cursor: pointer; }
+.cm-ctl .seg button + button { margin-left: -1px; }
+.cm-ctl button[aria-pressed="true"] { color: var(--bg); background: var(--fg); }
+.cm-ctl input { width: 6rem; margin: 0 0.2rem; accent-color: var(--fg); }
+.cm-ctl output { min-width: 2.6em; text-align: right; }
+@container (min-width: 740px) {   /* two columns */
+  .cm-ctl { grid-template-columns: auto auto; justify-content: space-between; }
+  .cm-ctl > div { grid-template-columns: auto auto; }
+}
+@container (max-width: 420px) {   /* labels on top */
+  .cm-ctl > div { grid-template-columns: minmax(0, 1fr); gap: 0.15rem; }
+  .cm-ctl [role="group"]:not(:last-child) { margin-bottom: 0.45rem; }
+}

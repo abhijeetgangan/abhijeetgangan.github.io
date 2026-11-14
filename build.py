@@ -34,6 +34,8 @@ class Page:
     title: str
     summary: str = ""
     html: str = ""
+    description: str = ""  # <meta> description, if not the summary
+    css: str = ""  # a stylesheet of its own, in static/css
 
 
 def load_page(path: Path) -> Page:
@@ -44,7 +46,8 @@ def load_page(path: Path) -> Page:
     home = path.stem == "index"
     return Page("home" if home else "page", "/" if home else f"/{path.stem}/",
                 meta.get("title") or path.stem.replace("-", " ").title(), meta.get("summary", ""),
-                markdown.markdown(body, extensions=EXTENSIONS, extension_configs=EXTENSION_CONFIGS, output_format="html"))
+                markdown.markdown(body, extensions=EXTENSIONS, extension_configs=EXTENSION_CONFIGS, output_format="html"),
+                meta.get("description", ""), meta.get("css", ""))
 
 
 def build(base_url: str = "", serve: bool = False) -> None:
